@@ -14,8 +14,8 @@
 ### ✨ About me
 
 - 🛠️ Data Engineer with **5 years** in data & BI, across several business sectors.
-- ⚙️ In production I work with **ClickHouse**, **SQL** and **Python** to build and industrialize data flows.
-- ☁️ On **GCP**, I built an end-to-end pipeline: BigQuery, Cloud Run, Cloud Composer (Airflow), dbt, Terraform.
+- ⚙️ In production I work with **ClickHouse**, **SQL**, **Python**, **dbt** and **Airflow** to build and industrialize data flows.
+- ☁️ On **GCP**, I built end-to-end pipeline: BigQuery, Cloud Run, Cloud Composer (Airflow), dbt, Terraform.
 - 📊 I care about data that business teams can trust: tested, documented, and easy to use.
 
 ### 🧰 Tech stack
